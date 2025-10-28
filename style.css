@@ -1,0 +1,370 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #f9f9f9;
+}
+
+/* navbar */
+#navbar {
+    height: 80px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#navbar h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #db4a87;
+}
+
+#nav-links {
+    display: flex;
+    margin-left: 40px;
+    gap: 30px;
+}
+
+#nav-links a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+#nav-links a:hover {
+    color: #db4a87;
+}
+
+#button {
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+}
+
+#but1 {
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: black;
+    background-color: #f3f3f3;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#but2 {
+    padding: 12px 20px;
+    border-radius: 20px;
+    color: white;
+    background-color: #0d0c22;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#but1:hover {
+    background-color: #e0e0e0;
+}
+
+#but2:hover {
+    background-color: #333;
+}
+
+/* first-container */
+#container {
+    width: 100%;
+    max-width: 900px;
+    margin: 60px auto 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+#container h1 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #0d0c22;
+}
+
+#container p {
+    margin-top: 14px;
+    font-weight: 500;
+    font-size: 18px;
+    color: #444;
+    line-height: 1.6;
+}
+
+
+/* cont */
+#cont {
+    display: flex;
+    margin-top: 30px;
+    gap: 20px;
+    justify-content: center;
+}
+
+#cont button {
+    padding: 12px 25px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e0e0e0;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#cont button i {
+    font-size: 18px;
+    margin-right: 8px;
+}
+
+#cont .active {
+    background-color: #0d0c22;
+    color: white;
+    border-color: #0d0c22;
+}
+
+#cont button:not(.active) {
+    background-color: white;
+    color: #333;
+}
+
+#cont button:not(.active):hover {
+    background-color: #f3f3f3;
+}
+
+/* input */
+.search-box {
+    margin-top: 40px;
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 18px 60px 18px 25px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s;
+    background-color: #f3f3f3;
+    color: #333;
+}
+
+.search-box input::placeholder {
+    color: #777;
+}
+
+.search-box input:hover {
+    border-color: #db4a87;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(219, 74, 135, 0.2);
+}
+
+.search-box i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    cursor: pointer;
+    background-color: #db4a87;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+/* popular */
+.popular-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.popular-section strong {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.popular-section button {
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #e0e0e0;
+    border-radius: 20px;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.popular-section button:hover {
+    background-color: #0d0c22;
+    color: white;
+    border-color: #0d0c22;
+}
+
+/* --- CARD CONTAINER --- */
+
+#card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* --- CARD STYLING --- */
+
+.card {
+    height: 250px;
+    width: 350px;
+    background-color: white;
+    transition: all ease 0.5s;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.card img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+/* --- CARD BOTTOM ---*/
+.card-bottom {
+    height: 100px;
+    width: 100%;
+    position: absolute;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    bottom: -100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    transition: bottom 0.5s ease;
+}
+
+.card:hover .card-bottom {
+    bottom: 0;
+}
+
+.card-bottom h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}
+
+/* --- CARD ICON ---*/
+.card-icon {
+    display: flex;
+    gap: 10px;
+}
+
+.card-icon i {
+    padding: 10px;
+    background-color: white;
+    border-radius: 50%;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.card-icon i:hover {
+    background-color: #db4a87;
+    color: white;
+}
+
+/* cont-button */
+
+
+
+#cont-button button {
+    margin-left: 46%;
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: white;
+    background-color: black;
+    border: none;
+
+}
+
+#cont-button button:hover {
+    background-color: #333;
+}
+
+
+/* fot */
+
+#fot {
+    margin-top: 70px;
+    height: 300px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow: auto;
+}
+
+#fot::-webkit-scrollbar
+{
+    display: none;
+}
+
+#fot #fot1 {
+    display: flex;
+    gap: 20px;
+}
+
+#fot1 img{
+    height: 250px;
+    width: 250px;
+    background-color: white;
+    margin: 30px;
+    object-fit: cover;
+    border-radius: 10%;
+    flex-shrink: 0;
+}
+
+
